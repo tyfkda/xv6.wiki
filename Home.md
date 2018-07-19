@@ -7,4 +7,9 @@
   * bmapstart: 57, size=1 (= FSSIZE / (BSIZE * 8) + 1)
   * freeblock: 58~
 
+
+### Process switch
+
+(Investigate how process switching is executed.)
+
 .
