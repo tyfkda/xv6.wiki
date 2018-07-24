@@ -10,4 +10,8 @@ ESC = `0x1b`
     * Use `struct winsize ws; ioctl(1, TIOCGWINSZ, &ws) == 0`, or
     * move cursor to far position (e.g. `ESC[999CESC[999B`), then get cursor position
 
+### Referece
+
+  * [エスケープシーケンス一覧](http://nanno.dip.jp/softlib/man/rlogin/ctrlcode.html)
+
 .
