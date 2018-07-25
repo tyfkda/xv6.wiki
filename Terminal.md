@@ -14,4 +14,11 @@ ESC = `0x1b`
 
   * [エスケープシーケンス一覧](http://nanno.dip.jp/softlib/man/rlogin/ctrlcode.html)
 
+
+### termios
+
+  * [Serial Programming/termios - Wikibooks, open books for an open world](https://en.wikibooks.org/wiki/Serial_Programming/termios)
+  * [端末のエコービットを変える](https://qiita.com/hidetzu/items/553f726a72e0b76b5c70)
+    * `stty --all`
+
 .
