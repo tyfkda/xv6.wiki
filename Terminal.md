@@ -13,7 +13,7 @@ ESC = `0x1b`
 ### Referece
 
   * [エスケープシーケンス一覧](http://nanno.dip.jp/softlib/man/rlogin/ctrlcode.html)
-    * ESC [ <nn> n : DSR (Device Status Report), nn='6' => Return cursor position.
+    * `ESC` `[` `<nn>` `n` : DSR (Device Status Report), nn='6' => Return cursor position.
 
 
 ### termios
