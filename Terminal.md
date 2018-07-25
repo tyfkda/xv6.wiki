@@ -18,6 +18,8 @@ ESC = `0x1b`
 ### termios
 
   * [Serial Programming/termios - Wikibooks, open books for an open world](https://en.wikibooks.org/wiki/Serial_Programming/termios)
+  * [c - Reading the Device Status Report ANSI escape sequence reply - Stack Overflow](https://stackoverflow.com/a/30698932/6667631)
+    * `term.c_lflag &=~ICANON; term.c_lflag &=~ECHO;`
   * [端末のエコービットを変える](https://qiita.com/hidetzu/items/553f726a72e0b76b5c70)
     * `stty --all`
 
