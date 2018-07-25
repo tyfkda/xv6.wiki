@@ -14,6 +14,7 @@ ESC = `0x1b`
 
   * [エスケープシーケンス一覧](http://nanno.dip.jp/softlib/man/rlogin/ctrlcode.html)
     * `ESC` `[` `<nn>` `n` : DSR (Device Status Report), nn='6' => Return cursor position.
+  * [Linux console - Wikipedia](https://en.wikipedia.org/wiki/Linux_console)
 
 
 ### termios
