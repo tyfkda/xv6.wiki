@@ -10,7 +10,7 @@
 
 ### Process switch
 
-  1. Timer interrupt
+  1. Timer interrupt (100ms)
   2. trap.c `trap()`, `case T_IRQ0 + IRQ_TIMER:`
   3. proc.c `yield()`
   4. proc.c `shed()`
