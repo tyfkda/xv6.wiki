@@ -10,6 +10,10 @@
 
 ### Process switch
 
-(Investigate how process switching is executed.)
+  1. Timer interrupt
+  2. trap.c `trap()`, `case T_IRQ0 + IRQ_TIMER:`
+  3. proc.c `yield()`
+  4. proc.c `shed()`
+  5. swtch.S `swtch`
 
 .
