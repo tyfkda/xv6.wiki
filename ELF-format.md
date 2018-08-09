@@ -1,3 +1,8 @@
+### Format 
+
+  * [elf.h](https://github.com/tyfkda/xv6/blob/master/kernel/elf.h)
+
+
 ### Check
 
 ```sh
@@ -20,5 +25,9 @@ Program Headers:
    00     .text .rodata .eh_frame .data .bss
    01
 ```
+
+### How to load in XV6
+
+  * [exec()](https://github.com/tyfkda/xv6/blob/master/kernel/exec.c#L54)
 
 //
