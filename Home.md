@@ -8,6 +8,20 @@
   * freeblock: 58~
 
 
+### Boot process
+
+  * [bootasm.S](https://github.com/tyfkda/xv6-public/blob/master/bootasm.S)
+  * [bootmain.c: bootmain()](https://github.com/tyfkda/xv6-public/blob/master/bootmain.c#L18)
+  * [entry.S](https://github.com/tyfkda/xv6-public/blob/master/entry.S)
+  * [main.c: main()](https://github.com/tyfkda/xv6-public/blob/master/main.c#L18)
+  * [proc.c: userinit()](https://github.com/tyfkda/xv6-public/blob/master/proc.c#L121) -> Spawn "initcode" proc
+  * [main.c: mpmain()](https://github.com/tyfkda/xv6-public/blob/master/main.c#L52)
+  * [proc.c: scheduler()](https://github.com/tyfkda/xv6-public/blob/master/proc.c#L323)
+  * [initcode.S](https://github.com/tyfkda/xv6-public/blob/master/initcode.S)
+  * [init.c: main()](https://github.com/tyfkda/xv6-public/blob/master/init.c#L11) -> Exec "sh" (Loop forever)
+  * [sh.c: main()](https://github.com/tyfkda/xv6-public/blob/master/sh.c#L145) : Shell process
+
+
 ### Process switch
 
   1. Timer interrupt (100ms)
@@ -15,5 +29,61 @@
   3. proc.c `yield()`
   4. proc.c `shed()`
   5. swtch.S `swtch`
+
+
+### write to stdout
+
+Kernel:
+
+  * sysfile.c: sys_write()
+  * file.c: filewrite()
+  * fs.c: writei()  => `return devsw[ip->major].write(ip, src, n);`
+    * console.c: consoleinit()  => `devsw[1].write = consolewrite`
+  * console.c: consolewrite()
+  * console.c: consputc()
+  * uart.c: uartputc()
+  * console.c: cgaputc()
+
+
+### Pipe
+
+Creation:
+
+  * User space:
+    * usys.S: pipe(int*)
+  * Kernel space:
+    * vectors.S: vector64 (T_SYSCALL=64)
+    * trapasm.S: alltraps
+    * trap.c: trap()
+    * syscall.c: syscall()
+    * sysfile.c: sys_pipe()
+    * pipe.c: pipealloc()
+      * filealloc x 2, 1 for read, 1 for write
+      * kalloc x 1, used to keep pipe struct.
+
+Write:
+
+  * sysfile.c: sys_write()
+  * file.c: filewrite()
+  * pipe.c: pipewrite()
+
+Read:
+
+  * sysfile.c: sys_read()
+  * file.c: fileread()
+  * pipe.c: piperead()
+
+
+### TODOs
+
+  * Sleep/wakeup mechanism
+  * Fork/exec mechanism
+  * Support `>>` in shell
+    * Add file append mode
+  * Add mtime to file info
+    * RTC
+  * Analyze ELF execution sequence (How to allocate memory, etc.)
+  * Use .text, .rodata, .data, .bss sections
+  * POSIX
 
 .
