@@ -86,4 +86,21 @@ Read:
   * Use .text, .rodata, .data, .bss sections
   * POSIX
 
+
+### Memory map
+
+```sh
+$ memmap
+execelf: /bin/memmap
+  vaddr=0, memsz=2908, filesz=18d1, sz=2908
+  sz=2908
+  sp=5000
+main: 0x0
+bss: 0x18e0
+const_data: 0x1800
+rw_data: 0x13e0
+stack: 0x4f6c
+sbrk: 0x5000
+```
+
 .
