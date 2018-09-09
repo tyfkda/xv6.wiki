@@ -17,7 +17,7 @@
   * [proc.c: userinit()](https://github.com/tyfkda/xv6-public/blob/master/proc.c#L121) -> Spawn "initcode" proc
   * [main.c: mpmain()](https://github.com/tyfkda/xv6-public/blob/master/main.c#L52)
   * [proc.c: scheduler()](https://github.com/tyfkda/xv6-public/blob/master/proc.c#L323)
-  * [initcode.S](https://github.com/tyfkda/xv6-public/blob/master/initcode.S)
+  * [initcode.S](https://github.com/tyfkda/xv6-public/blob/master/initcode.S) -> Exec "init"
   * [init.c: main()](https://github.com/tyfkda/xv6-public/blob/master/init.c#L11) -> Exec "sh" (Loop forever)
   * [sh.c: main()](https://github.com/tyfkda/xv6-public/blob/master/sh.c#L145) : Shell process
 
