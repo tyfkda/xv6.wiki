@@ -103,4 +103,10 @@ stack: 0x4f6c
 sbrk: 0x5000
 ```
 
+### Memory Map (kernel)
+
+| Address | Entity |
+|----|----|
+| 0x80100000- | Kernel program |
+
 .
