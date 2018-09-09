@@ -103,6 +103,8 @@ stack: 0x4f6c
 sbrk: 0x5000
 ```
 
+  * User stack: `1` x `PGSIZE` = `4096`
+
 ### Memory Map (kernel)
 
 | Address | Entity |
