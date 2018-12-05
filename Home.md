@@ -92,18 +92,21 @@ Read:
 ```sh
 $ memmap
 execelf: /bin/memmap
-  vaddr=0, memsz=2908, filesz=18d1, sz=2908
-  sz=2908
-  sp=5000
-main: 0x0
-bss: 0x18e0
-const_data: 0x1800
-rw_data: 0x13e0
-stack: 0x4f6c
-sbrk: 0x5000
+  vaddr=1000, memsz=2c68, filesz=1c31, sz=3c68
+  sz=3c68
+  sp=6000
+main: 0x1046
+bss: 0x2c40
+const_data: 0x2660
+rw_data: 0x2b60
+stack: 0x5f58
+sbrk: 0x6000
 ```
 
   * User stack: `1` x `PGSIZE` = `4096`
+  * elfの段階でプログラム、定数データ、読み書きデータ、未初期化領域もすべて１つの領域になっていて、連続したメモリ領域に確保・読み込まれる。
+  * その直後に1ページのアクセス不可領域、そしてスタック領域が確保される。
+
 
 ### Memory Map (kernel)
 
