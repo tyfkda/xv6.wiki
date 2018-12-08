@@ -114,4 +114,10 @@ sbrk: 0x6000
 |----|----|
 | 0x80100000- | Kernel program |
 
+
+### コミットメモ
+
+  * 0番地を空けて、アクセスするとページフォルトが起こるようにする: [33a6ea2](https://github.com/tyfkda/xv6/commit/33a6ea2129139aa5e8af9e6e4f86835e392f19a0)
+  * スタックをコード・データ領域から離す: [df4cc7b](https://github.com/tyfkda/xv6/commit/df4cc7b5f2f1b513d5ef7c51357664ad87b07221)
+
 .
