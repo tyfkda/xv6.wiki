@@ -114,6 +114,15 @@ sbrk: 0x6000
 |----|----|
 | 0x80100000- | Kernel program |
 
+### Memory Map (user)
+
+| Virtual Address | Entity |
+|----|----|
+| 0x00001000- | User program |
+|             | data, bss |
+|             | heap |
+| 0x10000000- | User stack |
+
 
 ### コミットメモ
 
