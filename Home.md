@@ -21,6 +21,7 @@
   * [init.c: main()](https://github.com/tyfkda/xv6-public/blob/master/init.c#L11) -> Exec "sh" (Loop forever)
   * [sh.c: main()](https://github.com/tyfkda/xv6-public/blob/master/sh.c#L145) : Shell process
 
+  * 参考：[xv6実装の詳解(boot処理編: segmentationとpagingを中心に) - Qiita](https://qiita.com/knknkn1162/items/cb06f19e1f999bf098a1)
 
 ### Process switch
 
