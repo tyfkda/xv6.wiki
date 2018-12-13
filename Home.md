@@ -129,5 +129,6 @@ sbrk: 0x6000
 
   * 0番地を空けて、アクセスするとページフォルトが起こるようにする: [33a6ea2](https://github.com/tyfkda/xv6/commit/33a6ea2129139aa5e8af9e6e4f86835e392f19a0)
   * スタックをコード・データ領域から離す: [3d6de31](https://github.com/tyfkda/xv6/commit/3d6de31ba76777189df88cc2d2a21aa9b817d8b8)
+  * コード領域を書き込み不可にする: [71c279a](https://github.com/tyfkda/xv6/commit/71c279a230816259e62dd85a32116a71610db212)
 
 .
